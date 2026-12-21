@@ -8,8 +8,6 @@ def forward_loss(w: float, x: float, y: float) -> tuple[float, float, float]:
 
 
 def numerical_grad_w(w: float, x: float, y: float, h: float = 1e-6) -> float:
-    """Estimate dL/dw using central finite differences: (L(w+h) - L(w-h)) / (2h)."""
-    # TODO: Evaluate forward_loss at (w + h) and (w - h), then return (L+ - L-) / (2 * h)
     loss_plus = forward_loss(w+h,x,y)[2]
     loss_minus = forward_loss(w-h,x,y)[2]
     grad = (loss_plus-loss_minus)/2.0*h
