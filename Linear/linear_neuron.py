@@ -15,7 +15,7 @@ def main():
     w=0
     b=0
     lr=0.001
-    train = [(3,7)]
+    train = [(1, 3), (3, 7), (5, 11)]
     for i in range(1000):
         for x,y in train:
             error = update(w,x,b,y)
