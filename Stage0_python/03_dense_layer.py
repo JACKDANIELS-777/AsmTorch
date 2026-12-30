@@ -28,8 +28,7 @@ for epoch in range(5000):
     for x, y in zip(xs, ys):
        
         p = [sum(w[i][j] * x[j] for j in range(len(x))) + b[i] for i in range(len(w))]
-
-   
+        
         error = [p[i] - y[i] for i in range(len(p))]
         total_loss += sum(e ** 2 for e in error)
 
